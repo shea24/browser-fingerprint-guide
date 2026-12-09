@@ -61,3 +61,4 @@
 - [01. 指纹浏览器和无痕模式到底有什么区别？一文讲透防串号原理与 3 个常见误区](docs/01-incognito-vs-fingerprint-browser.md)
 - [02. 多人合管一家店铺怎么不串号？指纹浏览器团队共享环境实测](docs/02-team-shared-environments.md)
 - [03. 免费指纹浏览器真的好用吗？实测这 4 个隐藏功能，比不少收费工具还顺手](docs/03-free-fingerprint-browser-advanced-features.md)
+- [04. 清了 Cookie 还是被认出同一台电脑？浏览器指纹 4 个隐藏特征拆解与隔离方案对比（2026）](docs/04-browser-fingerprint-hidden-traits-and-isolation.md)
