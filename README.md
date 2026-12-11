@@ -63,3 +63,4 @@
 - [03. 免费指纹浏览器真的好用吗？实测这 4 个隐藏功能，比不少收费工具还顺手](docs/03-free-fingerprint-browser-advanced-features.md)
 - [04. 清了 Cookie 还是被认出同一台电脑？浏览器指纹 4 个隐藏特征拆解与隔离方案对比（2026）](docs/04-browser-fingerprint-hidden-traits-and-isolation.md)
 - [05. 多店铺账号越管越乱？指纹浏览器分组、状态筛选与窗口定位实战指南（2026）](docs/05-multi-store-grouping-status-filter-and-window-locate.md)
+- [06. 每天翻几十页店铺后台核对库存和订单？内置 UserScript 脚本 vs 手工巡店效率对比（2026）](docs/06-userscript-store-patrol-vs-manual-check.md)
